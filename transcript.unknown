@@ -1,0 +1,26 @@
+vsim -gui work.tb_fsm_moore
+# vsim -gui work.tb_fsm_moore 
+# Start time: 07:48:22 on Dec 01,2025
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.tb_fsm_moore(behavior)
+# Loading work.fsm_moore(behavioral)
+add wave -position insertpoint  \
+sim:/tb_fsm_moore/clk_period \
+sim:/tb_fsm_moore/clk_tb \
+sim:/tb_fsm_moore/input_tb \
+sim:/tb_fsm_moore/output_tb \
+sim:/tb_fsm_moore/reset_tb
+run
+force -freeze sim:/tb_fsm_moore/input_tb 0 0
+run
+force -freeze sim:/tb_fsm_moore/input_tb 1 0
+run
+force -freeze sim:/tb_fsm_moore/clk_tb 1 0
+force -freeze sim:/tb_fsm_moore/clk_tb 0 0
+run
+force -freeze sim:/tb_fsm_moore/reset_tb 1 0
+run
+# End time: 07:52:41 on Dec 01,2025, Elapsed time: 0:04:19
+# Errors: 0, Warnings: 1
